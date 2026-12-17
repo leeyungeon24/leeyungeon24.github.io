@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atelier Bon · 아틀리에본 — AI 이미지 · 숏폼 · 브랜드송 · 차트 바이블</title>
+<meta name="description" content="아틀리에본(Atelier Bon)은 AI로 브랜드의 얼굴을 짓는 크리에이티브 스튜디오입니다. AI 제품·모델컷, 광고 숏폼, 브랜드송·BGM, 터치 보이스 카드, 실전 차트 바이블 전자책을 제작·판매합니다.">
+<meta name="theme-color" content="#0f172a">
+<meta name="author" content="Atelier Bon">
+<link rel="canonical" href="https://leeyungeon24.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atelier Bon · 아틀리에본">
+<meta property="og:title" content="Atelier Bon · 아틀리에본 — AI Creative Studio">
+<meta property="og:description" content="촬영도, 모델 섭외도 없이. 제품컷부터 숏폼 광고, 브랜드송, 인터랙티브 카드까지 — 브랜드의 시각·청각 자산을 한 곳에서.">
+<meta property="og:url" content="https://leeyungeon24.github.io/">
+<meta property="og:image" content="https://leeyungeon24.github.io/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Atelier Bon · 아틀리에본",
+  "url": "https://leeyungeon24.github.io/",
+  "image": "https://leeyungeon24.github.io/assets/og-cover.png",
+  "description": "AI 기반 크리에이티브 스튜디오. AI 제품·모델컷 이미지, 광고 숏폼 영상, 브랜드송·BGM, 터치 보이스 모바일 카드, 실전 차트 바이블 전자책.",
+  "areaServed": "KR",
+  "sameAs": [
+    "https://kmong.com/gig/929676",
+    "https://atelierbon.gumroad.com"
+  ]
+}
+</script>
+<style>
+  :root{
+    --navy:#0f172a;
+    --navy-2:#131e35;
+    --navy-3:#0b1120;
+    --gold:#d4af37;
+    --gold-2:#f0d68c;
+    --gold-dim:rgba(212,175,55,.22);
+    --ink:#f3efe6;
+    --muted:#9aa4b8;
+    --line:rgba(212,175,55,.18);
+    --card:rgba(255,255,255,.035);
+    --radius:20px;
+    --shadow:0 24px 60px -28px rgba(0,0,0,.85);
+    --serif:"Cormorant Garamond","Noto Serif KR",Georgia,"Apple SD Gothic Neo",serif;
+    --sans:"Noto Sans KR","Inter",-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--navy);color:var(--ink);
+    font-family:var(--sans);font-weight:300;line-height:1.75;
+    letter-spacing:-.01em;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+    background:
+      radial-gradient(900px 520px at 78% -8%,rgba(212,175,55,.16),transparent 62%),
+      radial-gradient(760px 480px at 8% 6%,rgba(56,92,160,.20),transparent 60%),
+      linear-gradient(180deg,#0f172a 0%,#0d1424 45%,#0b1120 100%);
+  }
+  body::after{
+    content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.35;
+    background-image:linear-gradient(rgba(212,175,55,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(212,175,55,.05) 1px,transparent 1px);
+    background-size:88px 88px;
+    mask-image:radial-gradient(circle at 50% 0%,#000 0%,transparent 72%);
+    -webkit-mask-image:radial-gradient(circle at 50% 0%,#000 0%,transparent 72%);
+  }
+  img{max-width:100%;display:block;height:auto}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(1160px,calc(100% - 2.6rem));margin-inline:auto}
+  .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+  /* ---------- header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    background:rgba(11,17,32,.72);
+    border-bottom:1px solid rgba(212,175,55,.12);
+  }
+  .header-in{display:flex;align-items:center;gap:1rem;min-height:70px;justify-content:space-between}
+  .brand{display:flex;align-items:center;gap:.7rem;min-width:0}
+  .brand img{width:38px;height:38px;border-radius:9px;border:1px solid var(--gold-dim)}
+  .brand-name{display:flex;flex-direction:column;line-height:1.15}
+  .brand-name b{font-family:var(--serif);font-size:1.16rem;font-weight:600;letter-spacing:.14em}
+  .brand-name span{font-size:.62rem;letter-spacing:.34em;color:var(--gold);text-transform:uppercase}
+  .nav{display:flex;align-items:center;gap:1.6rem}
+  .nav a{font-size:.84rem;letter-spacing:.02em;color:#cfd6e4;position:relative;padding:.35rem 0}
+  .nav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--gold);transition:width .28s ease}
+  .nav a:hover{color:#fff}
+  .nav a:hover::after{width:100%}
+  .header-cta{display:inline-flex;align-items:center;gap:.45rem;padding:.62rem 1.05rem;border-radius:999px;
+    background:linear-gradient(135deg,#f0d68c,#d4af37 62%,#b8912a);color:#161d2e;font-weight:700;font-size:.8rem;white-space:nowrap;
+    box-shadow:0 10px 26px -14px rgba(212,175,55,.9)}
+  .header-cta:hover{filter:brightness(1.06)}
+  .nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;color:var(--ink);width:42px;height:40px;cursor:pointer;font-size:1.05rem}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;padding:clamp(3.4rem,8vw,6.4rem) 0 clamp(3rem,6vw,4.6rem)}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:.7rem;font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:0 0 1.5rem}
+  .eyebrow::before{content:"";width:38px;height:1px;background:var(--gold);opacity:.7}
+  h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.5rem,5.6vw,4.15rem);line-height:1.14;margin:0 0 1.1rem;letter-spacing:-.02em}
+  h1 .gold{background:linear-gradient(100deg,#f5e3ac,#d4af37 55%,#a8852a);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero-en{font-family:var(--serif);font-style:italic;font-size:1.02rem;letter-spacing:.02em;color:#c8cfdd;margin:0 0 1.35rem}
+  .hero p.lead{font-size:1.02rem;color:#b8c1d2;max-width:34rem;margin:0 0 1.6rem}
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 2rem;padding:0;list-style:none}
+  .chips li{font-size:.76rem;letter-spacing:.02em;padding:.4rem .78rem;border:1px solid var(--line);border-radius:999px;color:#dfe5ef;background:rgba(255,255,255,.03)}
+  .cta-row{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.92rem 1.6rem;border-radius:999px;font-weight:700;font-size:.89rem;letter-spacing:.01em;transition:transform .25s ease,filter .25s ease,background .25s ease,border-color .25s ease}
+  .btn--gold{background:linear-gradient(135deg,#f3dd9d,#d4af37 60%,#b38d27);color:#141b2b;box-shadow:0 18px 40px -20px rgba(212,175,55,.95)}
+  .btn--ghost{border:1px solid rgba(212,175,55,.45);color:var(--gold-2);background:rgba(212,175,55,.04)}
+  .btn:hover{transform:translateY(-2px)}
+  .btn--gold:hover{filter:brightness(1.05)}
+  .btn--ghost:hover{background:rgba(212,175,55,.1);border-color:var(--gold)}
+  .hero-note{margin:1.15rem 0 0;font-size:.76rem;color:var(--muted);letter-spacing:.02em}
+
+  .hero-art{position:relative;display:flex;justify-content:center}
+  .monogram{
+    position:relative;width:min(100%,370px);aspect-ratio:1/1;border-radius:26px;
+    background:radial-gradient(120% 120% at 30% 10%,#1b2740,#0d1526 62%,#080d18);
+    border:1px solid rgba(212,175,55,.32);
+    box-shadow:var(--shadow),inset 0 0 0 1px rgba(255,255,255,.03);
+    display:grid;place-items:center;overflow:hidden;
+  }
+  .monogram::before{content:"";position:absolute;inset:14px;border:1px solid rgba(212,175,55,.22);border-radius:18px}
+  .monogram::after{content:"";position:absolute;width:150%;height:150%;top:-70%;left:-40%;
+    background:conic-gradient(from 210deg,transparent 0deg,rgba(212,175,55,.16) 60deg,transparent 130deg);
+    animation:sheen 9s linear infinite}
+  @keyframes sheen{to{transform:rotate(360deg)}}
+  .monogram img{width:56%;border-radius:14px;position:relative;z-index:1;box-shadow:0 18px 42px -18px #000}
+  .float-card{
+    position:absolute;padding:.7rem .95rem;border-radius:14px;background:rgba(13,20,36,.92);
+    border:1px solid var(--line);box-shadow:0 18px 40px -24px #000;backdrop-filter:blur(6px);
+    font-size:.74rem;letter-spacing:.02em;color:#e6ebf4;display:flex;align-items:center;gap:.5rem;white-space:nowrap
+  }
+  .float-card b{color:var(--gold-2);font-weight:700;font-size:.9rem}
+  .float-card--1{top:8%;left:-6%}
+  .float-card--2{bottom:12%;right:-7%}
+  .float-card--3{bottom:-3%;left:6%}
+
+  /* ---------- stats ---------- */
+  .stats{border-top:1px solid rgba(212,175,55,.14);border-bottom:1px solid rgba(212,175,55,.14);background:rgba(255,255,255,.015)}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(212,175,55,.14)}
+  .stat{background:var(--navy);padding:1.5rem 1.2rem;text-align:center}
+  .stat b{display:block;font-family:var(--serif);font-size:1.85rem;color:var(--gold-2);font-weight:600;line-height:1.2}
+  .stat span{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+  /* ---------- sections ---------- */
+  section{padding:clamp(3.6rem,7vw,5.6rem) 0}
+  .sec-head{margin-bottom:clamp(1.8rem,4vw,2.9rem);max-width:44rem}
+  .sec-head .eyebrow{margin-bottom:.9rem}
+  h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.85rem,3.6vw,2.7rem);line-height:1.22;margin:0 0 .7rem;letter-spacing:-.015em}
+  .sec-head p{color:var(--muted);margin:0;font-size:.95rem}
+
+  /* ---------- service cards ---------- */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.35rem}
+  .card{
+    position:relative;display:flex;flex-direction:column;overflow:hidden;border-radius:var(--radius);
+    background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015));
+    border:1px solid rgba(212,175,55,.16);box-shadow:0 20px 46px -34px #000;
+    transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease;
+  }
+  .card:hover{transform:translateY(-6px);border-color:rgba(212,175,55,.5);box-shadow:0 30px 60px -34px rgba(0,0,0,.9)}
+  .card-media{position:relative;aspect-ratio:4/3;overflow:hidden;background:#0b1120}
+  .card-media img{width:100%;height:100%;object-fit:cover;transition:transform .55s ease}
+  .card:hover .card-media img{transform:scale(1.05)}
+  .card-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 48%,rgba(11,17,32,.9))}
+  .badge{position:absolute;top:.85rem;left:.85rem;z-index:2;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;
+    padding:.34rem .6rem;border-radius:6px;font-weight:700}
+  .badge--on{background:linear-gradient(135deg,#f4e0a4,#d4af37);color:#161d2e}
+  .badge--soon{background:rgba(11,17,32,.82);border:1px solid rgba(212,175,55,.5);color:var(--gold-2)}
+  .card-body{padding:1.3rem 1.35rem 1.45rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+  .card-body h3{margin:0;font-size:1.06rem;font-weight:700;letter-spacing:-.01em;line-height:1.4}
+  .card-en{font-family:var(--serif);font-style:italic;font-size:.84rem;color:var(--gold);letter-spacing:.02em;margin:-.2rem 0 .1rem}
+  .card-body p{margin:0;font-size:.86rem;color:#aab4c6;line-height:1.7}
+  .price{margin-top:auto;padding-top:.9rem;border-top:1px solid rgba(212,175,55,.14);font-size:.8rem;color:#cfd6e4;display:flex;flex-direction:column;gap:.18rem}
+  .price b{color:var(--gold-2);font-weight:700}
+  .card-cta{margin-top:.85rem;display:inline-flex;align-items:center;gap:.4rem;font-size:.83rem;font-weight:700;color:var(--gold-2)}
+  .card-cta span.arw{transition:transform .25s ease}
+  .card:hover .card-cta span.arw{transform:translateX(4px)}
+  .card-cta--muted{color:#7d879b;font-weight:500}
+  .card-cta--muted span.arw{display:none}
+
+  /* ---------- store ---------- */
+  .store{background:linear-gradient(180deg,rgba(212,175,55,.05),transparent 55%)}
+  .store-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+  .product{display:flex;flex-direction:column;border-radius:var(--radius);overflow:hidden;border:1px solid rgba(212,175,55,.2);
+    background:linear-gradient(180deg,rgba(20,29,48,.9),rgba(11,17,32,.9));box-shadow:var(--shadow)}
+  .product-media{aspect-ratio:16/9;overflow:hidden;position:relative}
+  .product-media img{width:100%;height:100%;object-fit:cover}
+  .product-tag{position:absolute;top:.8rem;right:.8rem;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;
+    background:#0b1120;border:1px solid var(--gold);color:var(--gold-2);padding:.32rem .58rem;border-radius:5px}
+  .product-body{padding:1.4rem 1.45rem 1.5rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+  .product-body h3{margin:0;font-size:1.12rem;font-weight:700}
+  .product-body .en{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:.86rem;margin-top:-.25rem}
+  .product-body ul{margin:.2rem 0 0;padding-left:1.05rem;font-size:.84rem;color:#aab4c6;line-height:1.75}
+  .product-buy{margin-top:auto;padding-top:1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+  .product-price{font-family:var(--serif);font-size:1.55rem;color:var(--gold-2);font-weight:700}
+  .product-price small{font-size:.68rem;font-family:var(--sans);color:var(--muted);letter-spacing:.06em;display:block;font-weight:400}
+
+  /* ---------- gallery ---------- */
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+  .shot{position:relative;overflow:hidden;border-radius:16px;border:1px solid rgba(212,175,55,.14);background:#0b1120}
+  .shot img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease,filter .4s ease}
+  .shot:hover img{transform:scale(1.06)}
+  .shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.5rem .9rem .8rem;font-size:.74rem;letter-spacing:.02em;color:#eef2f8;
+    background:linear-gradient(180deg,transparent,rgba(8,13,24,.92));opacity:.95}
+  .shot figcaption small{display:block;color:var(--gold-2);font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:.15rem}
+  .shot--tall{grid-row:span 2}
+  .shot--tall img{height:100%}
+
+  /* ---------- audio ---------- */
+  .audio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem}
+  .track{border:1px solid rgba(212,175,55,.18);border-radius:16px;padding:1.15rem 1.2rem;background:rgba(255,255,255,.03)}
+  .track h3{margin:0 0 .15rem;font-size:.95rem;font-weight:700}
+  .track .track-en{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:.78rem;margin:0 0 .8rem}
+  .track audio{width:100%;height:38px;filter:invert(.92) hue-rotate(180deg);border-radius:8px}
+  .track .meta{margin:.7rem 0 0;font-size:.72rem;color:var(--muted);letter-spacing:.04em}
+
+  /* ---------- process ---------- */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1.1rem;counter-reset:s}
+  .step{position:relative;padding:1.5rem 1.3rem;border-radius:16px;border:1px solid rgba(212,175,55,.16);background:rgba(255,255,255,.025);counter-increment:s}
+  .step::before{content:"0" counter(s);font-family:var(--serif);font-size:1.7rem;color:rgba(212,175,55,.55);display:block;line-height:1;margin-bottom:.7rem}
+  .step h3{margin:0 0 .35rem;font-size:.98rem;font-weight:700}
+  .step p{margin:0;font-size:.82rem;color:#a4aec0;line-height:1.7}
+
+  /* ---------- faq ---------- */
+  .faq{display:grid;gap:.7rem;max-width:52rem}
+  details{border:1px solid rgba(212,175,55,.16);border-radius:14px;background:rgba(255,255,255,.025);overflow:hidden}
+  details[open]{border-color:rgba(212,175,55,.4);background:rgba(212,175,55,.05)}
+  summary{cursor:pointer;list-style:none;padding:1.05rem 1.2rem;font-size:.9rem;font-weight:700;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--gold);font-size:1.1rem;font-weight:400;transition:transform .25s ease}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{margin:0;padding:0 1.2rem 1.15rem;font-size:.86rem;color:#aab4c6;line-height:1.8}
+
+  /* ---------- contact ---------- */
+  .contact-band{position:relative;overflow:hidden;border-radius:26px;border:1px solid rgba(212,175,55,.3);
+    background:radial-gradient(120% 160% at 15% 0%,rgba(212,175,55,.16),transparent 55%),linear-gradient(180deg,#131e35,#0b1120);
+    padding:clamp(2.2rem,5vw,3.6rem);text-align:center;box-shadow:var(--shadow)}
+  .contact-band h2{margin-bottom:.6rem}
+  .contact-band p{color:#b8c1d2;max-width:36rem;margin:0 auto 1.8rem;font-size:.93rem}
+  .contact-band .cta-row{justify-content:center}
+  .contact-note{margin-top:1.4rem;font-size:.74rem;color:var(--muted);letter-spacing:.03em}
+
+  /* ---------- footer ---------- */
+  footer{border-top:1px solid rgba(212,175,55,.14);padding:2.4rem 0 2.8rem;background:rgba(8,13,24,.6)}
+  .foot{display:flex;flex-wrap:wrap;gap:1.2rem;justify-content:space-between;align-items:center}
+  .foot-brand{display:flex;align-items:center;gap:.7rem}
+  .foot-brand img{width:34px;height:34px;border-radius:8px}
+  .foot-brand div{line-height:1.35}
+  .foot-brand b{font-family:var(--serif);letter-spacing:.14em;font-size:.95rem;font-weight:600}
+  .foot-brand span{display:block;font-size:.66rem;letter-spacing:.22em;color:var(--gold);text-transform:uppercase}
+  .foot-links{display:flex;gap:1.1rem;font-size:.78rem;color:#a9b3c5;flex-wrap:wrap}
+  .foot-links a:hover{color:var(--gold-2)}
+  .copy{width:100%;margin:1.4rem 0 0;font-size:.7rem;color:#6e788c;letter-spacing:.03em;line-height:1.9;border-top:1px solid rgba(255,255,255,.06);padding-top:1.2rem}
+
+  /* ---------- reveal ---------- */
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:960px){
+    .hero-grid{grid-template-columns:1fr;gap:2.6rem}
+    .hero-art{order:-1}
+    .monogram{width:min(74%,300px)}
+    .float-card--1{left:-2%}
+    .float-card--2{right:-2%}
+    .stats-grid{grid-template-columns:repeat(2,1fr)}
+    .gallery{grid-template-columns:repeat(2,1fr)}
+    .shot--tall{grid-row:span 1}
+  }
+  @media (max-width:820px){
+    .nav{
+      position:absolute;top:70px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:0;
+      background:rgba(9,14,26,.98);border-bottom:1px solid var(--line);padding:.4rem 1.3rem .9rem;
+      display:none;
+    }
+    .nav.open{display:flex}
+    .nav a{width:100%;padding:.75rem 0;border-bottom:1px solid rgba(255,255,255,.05);font-size:.9rem}
+    .nav a::after{display:none}
+    .nav-toggle{display:inline-grid;place-items:center}
+    .header-cta{display:none}
+  }
+  @media (max-width:560px){
+    .wrap{width:calc(100% - 1.8rem)}
+    .float-card{display:none}
+    .gallery{grid-template-columns:1fr;gap:.85rem}
+    .monogram{width:min(82%,280px)}
+    .btn{width:100%}
+    .cta-row{flex-direction:column;align-items:stretch}
+    .hero-note{text-align:center}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none;transition:none}
+    .monogram::after{animation:none}
+    .card:hover,.btn:hover{transform:none}
+  }
+  @media print{
+    body{background:#fff;color:#111}
+    body::before,body::after,.site-header,.hero-art,.float-card{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="Atelier Bon 아틀리에본 홈">
+      <img src="assets/logo.png" alt="Atelier Bon AB 모노그램 로고" width="38" height="38">
+      <span class="brand-name">
+        <b>ATELIER BON</b>
+        <span>아틀리에본</span>
+      </span>
+    </a>
+    <nav class="nav" id="nav" aria-label="주요 메뉴">
+      <a href="#services">서비스 Services</a>
+      <a href="#store">디지털 상품 Store</a>
+      <a href="#portfolio">포트폴리오 Portfolio</a>
+      <a href="#sound">사운드 Sound</a>
+      <a href="#process">진행 과정 Process</a>
+      <a href="#contact">문의 Contact</a>
+    </nav>
+    <a class="header-cta" href="https://kmong.com/gig/929676" target="_blank" rel="noopener">크몽에서 문의하기</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">AI Creative Studio · Seoul</p>
+        <h1 id="hero-title">브랜드의 얼굴을,<br><span class="gold">AI로 짓습니다</span></h1>
+        <p class="hero-en">We craft the face of your brand with AI.</p>
+        <p class="lead">촬영도, 모델 섭외도, 스튜디오도 없이. 제품컷 한 장부터 숏폼 광고, 브랜드송, 손끝에서 목소리가 나오는 모바일 카드까지 — 브랜드에 필요한 시각·청각 자산을 한 곳에서 만들어 드립니다.</p>
+        <ul class="chips" aria-label="주요 서비스 분야">
+          <li>AI 이미지</li>
+          <li>숏폼 영상</li>
+          <li>브랜드송 · BGM</li>
+          <li>터치 보이스 카드</li>
+          <li>실전 차트 바이블</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn--gold" href="https://kmong.com/gig/929676" target="_blank" rel="noopener">크몽에서 주문하기</a>
+          <a class="btn btn--ghost" href="https://atelierbon.gumroad.com" target="_blank" rel="noopener">Gumroad 스토어 ($9~)</a>
+        </div>
+        <p class="hero-note">크몽 1:1 메신저 상담 · 평균 제작 2~5일 · 상업용 라이선스 포함</p>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="monogram">
+          <img src="assets/logo.png" alt="" width="256" height="256" loading="eager">
+        </div>
+        <div class="float-card float-card--1"><b>27</b> AI Commercial Photos</div>
+        <div class="float-card float-card--2"><b>28p</b> Chart Bible PDF</div>
+        <div class="float-card float-card--3"><b>5</b> Services on Kmong</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>5종</b><span>크몽 서비스</span></div>
+      <div class="stat"><b>2종</b><span>Gumroad 상품</span></div>
+      <div class="stat"><b>27장</b><span>AI 포토팩</span></div>
+      <div class="stat"><b>1:1</b><span>직접 제작 · 상담</span></div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Services</p>
+        <h2 id="services-title">필요한 것만, 정확하게</h2>
+        <p>브랜드에 필요한 다섯 가지 제작 서비스. 현재 <strong>AI 제품·모델컷</strong>은 크몽에서 바로 주문할 수 있고, 나머지 네 가지는 심사를 거쳐 순차 오픈합니다.</p>
+      </div>
+
+      <div class="cards">
+
+        <article class="card reveal">
+          <div class="card-media">
+            <span class="badge badge--on">판매중 · On sale</span>
+            <img src="assets/service-image.jpg" alt="골드 드로퍼 화장품 병 제품 연출컷" width="652" height="488" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>AI 제품 연출컷 · 모델컷</h3>
+            <p class="card-en">AI Commercial Product &amp; Model Photography</p>
+            <p>촬영 없이 고화질 제품 연출컷과 모델컷을. 배경·조명·소품까지 원하는 무드로 맞춰 화장품·뷰티·식품·패션 상세페이지에 바로 쓸 수 있게 제작합니다.</p>
+            <div class="price">
+              <span>스탠다드 <b>15,000원</b> · 2장</span>
+              <span>디럭스 <b>35,000원</b> · 5장</span>
+              <span>프리미엄 <b>70,000원</b> · 10장 + 로고·배너</span>
+            </div>
+            <a class="card-cta" href="https://kmong.com/gig/929676" target="_blank" rel="noopener">크몽에서 보기 <span class="arw">→</span></a>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media">
+            <span class="badge badge--soon">심사중 · 곧 오픈</span>
+            <img src="assets/service-video.jpg" alt="AI 광고 숏폼 영상 세로형 키비주얼" width="652" height="488" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>AI 광고 숏폼 영상</h3>
+            <p class="card-en">AI Short-form Ad Video · Shorts / Reels</p>
+            <p>9:16 세로형 숏폼 광고. 3~5컷 구성에 자막·BGM까지 얹어 인스타 릴스, 유튜브 쇼츠, 틱톡에 바로 올릴 수 있는 형태로 납품합니다.</p>
+            <div class="price">
+              <span>스탠다드 <b>49,000원</b> · 디럭스 <b>89,000원</b></span>
+              <span>프리미엄 <b>149,000원</b></span>
+            </div>
+            <span class="card-cta card-cta--muted">크몽 심사중 (#936998)</span>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media">
+            <span class="badge badge--soon">심사중 · 곧 오픈</span>
+            <img src="assets/service-audio.jpg" alt="AI 브랜드송과 BGM 음원 키비주얼" width="652" height="488" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>AI 브랜드송 · 로고송 · BGM</h3>
+            <p class="card-en">Custom Brand Song &amp; BGM</p>
+            <p>가게 이름과 브랜드 톤만 알려 주시면 로고송·브랜드송·유튜브 BGM을 완성형 곡으로 만들어 드립니다. 보컬 버전과 연주 버전 중 고르실 수 있습니다.</p>
+            <div class="price">
+              <span>스탠다드 <b>29,000원</b> · 디럭스 <b>55,000원</b></span>
+              <span>프리미엄 <b>89,000원</b> (VAT 포함)</span>
+            </div>
+            <span class="card-cta card-cta--muted">크몽 심사중 (#937151)</span>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media">
+            <span class="badge badge--soon">심사중 · 곧 오픈</span>
+            <img src="assets/service-touchcard.jpg" alt="음악과 함께 빛나는 터치 보이스 모바일 카드 목업" width="652" height="488" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>터치 보이스 모바일 카드</h3>
+            <p class="card-en">Touch Voice Mobile Card</p>
+            <p>터치하면 목소리가 나오는 모바일 포토카드 웹페이지. 링크 하나로 카톡·인스타에 공유되고, 생일·기념일·팬레터·브랜드 굿즈로 쓸 수 있습니다.</p>
+            <div class="price">
+              <span>스탠다드 <b>29,000원</b> · 디럭스 <b>49,000원</b></span>
+              <span>프리미엄 <b>79,000원</b></span>
+            </div>
+            <span class="card-cta card-cta--muted">크몽 심사중 (#939260)</span>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media">
+            <span class="badge badge--on">PDF 판매중 · Gumroad</span>
+            <img src="assets/service-ebook.jpg" alt="실전 차트 바이블 전자책 표지" width="652" height="488" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>실전 차트 바이블 (전자책)</h3>
+            <p class="card-en">Practical Chart Bible · 28p PDF</p>
+            <p>하모닉 패턴 · 엘리어트 파동 · 거래량을 한 장의 타점 공식으로 정리한 실전 차트 교재. A4 28쪽, 차트 도식 15종을 담았습니다.</p>
+            <div class="price">
+              <span>Gumroad <b>$19</b> · PDF 28쪽</span>
+              <span>크몽 <b>29,000원</b> (심사중 #939593)</span>
+            </div>
+            <a class="card-cta" href="https://atelierbon.gumroad.com/l/practical-chart-bible" target="_blank" rel="noopener">영문판 바로 받기 <span class="arw">→</span></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- STORE -->
+  <section id="store" class="store" aria-labelledby="store-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Digital Store · Gumroad</p>
+        <h2 id="store-title">바로 내려받는 디지털 상품</h2>
+        <p>결제 즉시 파일로 받는 상품입니다. 전 세계 어디서나 카드로 결제할 수 있고, 구매 후 바로 사용할 수 있는 상업용 라이선스가 포함됩니다.</p>
+      </div>
+
+      <div class="store-grid">
+        <article class="product reveal">
+          <div class="product-media">
+            <span class="product-tag">$9 · 27 Photos</span>
+            <img src="assets/gumroad-photopack.jpg" alt="AI Commercial Photo Pack 27 커버 이미지" width="900" height="506" loading="lazy">
+          </div>
+          <div class="product-body">
+            <h3>AI Commercial Photo Pack 27</h3>
+            <p class="en">27장 상업용 AI 사진 팩</p>
+            <ul>
+              <li>27장 JPEG (6~9MP) + 콘택트시트 + 라이선스 안내</li>
+              <li>제품·공간·라이프스타일 등 상업용 소재 27컷</li>
+              <li>로열티 프리 · 상업적 사용 가능 (재판매 금지)</li>
+            </ul>
+            <div class="product-buy">
+              <span class="product-price">$9<small>KRW 약 12,000원</small></span>
+              <a class="btn btn--gold" href="https://atelierbon.gumroad.com/l/ai-photo-pack-27" target="_blank" rel="noopener">구매하기</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product reveal">
+          <div class="product-media">
+            <span class="product-tag">$19 · 28 Pages</span>
+            <img src="assets/gumroad-chartbible.jpg" alt="Practical Chart Bible 전자책 커버 이미지" width="900" height="506" loading="lazy">
+          </div>
+          <div class="product-body">
+            <h3>Practical Chart Bible</h3>
+            <p class="en">하모닉 · 엘리어트 파동 실전 교재 (영문판)</p>
+            <ul>
+              <li>A4 28쪽 PDF · 차트 도식 15종</li>
+              <li>하모닉 패턴 · 엘리어트 파동 · 거래량 타점 공식</li>
+              <li>구매자 이메일 워터마크 · 평생 소장</li>
+            </ul>
+            <div class="product-buy">
+              <span class="product-price">$19<small>KRW 약 25,000원</small></span>
+              <a class="btn btn--gold" href="https://atelierbon.gumroad.com/l/practical-chart-bible" target="_blank" rel="noopener">구매하기</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p style="margin:1.6rem 0 0"><a class="btn btn--ghost" href="https://atelierbon.gumroad.com" target="_blank" rel="noopener">스토어 전체 보기 · atelierbon.gumroad.com →</a></p>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" aria-labelledby="portfolio-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Portfolio</p>
+        <h2 id="portfolio-title">최근 작업</h2>
+        <p>실제로 제작해 크몽·Gumroad에 올린 결과물입니다. 모든 이미지와 음원은 AI 생성 또는 자체 제작물이며, 샘플은 상업용 라이선스로 사용하실 수 있습니다.</p>
+      </div>
+
+      <div class="gallery">
+        <figure class="shot reveal">
+          <img src="assets/gallery-p1.jpg" alt="뷰티 제품 연출컷 포트폴리오" width="900" height="1125" loading="lazy">
+          <figcaption><small>Product</small>뷰티 제품 연출컷</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <img src="assets/gallery-p2.jpg" alt="카페 마스코트 캐릭터 포트폴리오" width="900" height="1125" loading="lazy">
+          <figcaption><small>Character</small>카페 마스코트 캐릭터</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <img src="assets/gallery-p3.jpg" alt="패션 모델컷 포트폴리오" width="900" height="1125" loading="lazy">
+          <figcaption><small>Model</small>패션 모델컷</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <img src="assets/gallery-violet.jpg" alt="바이올렛 캐릭터 터치 보이스 카드 샘플" width="756" height="1344" loading="lazy">
+          <figcaption><small>Voice Card</small>터치 보이스 카드 · Violet</figcaption>
+        </figure>
+        <figure class="shot shot--tall reveal">
+          <img src="assets/chart-bible-preview.jpg" alt="실전 차트 바이블 4쪽 미리보기 시트" width="1000" height="1408" loading="lazy">
+          <figcaption><small>E-book</small>실전 차트 바이블 · 4쪽 미리보기</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <img src="assets/gallery-mascot.jpg" alt="카페 마스코트 광고 숏폼 키비주얼" width="652" height="488" loading="lazy">
+          <figcaption><small>Video</small>숏폼 광고 · 마스코트</figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <img src="assets/gallery-model.jpg" alt="패션 룩북 숏폼 키비주얼" width="652" height="488" loading="lazy">
+          <figcaption><small>Video</small>숏폼 광고 · 패션 룩북</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOUND -->
+  <section id="sound" aria-labelledby="sound-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Sound Preview</p>
+        <h2 id="sound-title">소리로 먼저 들어보세요</h2>
+        <p>브랜드송·광고 BGM·영상 배경음악 샘플입니다. 재생 버튼을 눌러 톤을 확인하고, 원하는 분위기를 알려 주시면 같은 결로 맞춤 제작해 드립니다.</p>
+      </div>
+
+      <div class="audio-grid">
+        <div class="track reveal">
+          <h3>브랜드송 · 로고송</h3>
+          <p class="track-en">Brand Jingle Sample</p>
+          <audio controls preload="none" src="assets/kmong_sample_brand_jingle.mp3">
+            브라우저가 오디오 재생을 지원하지 않습니다. <a href="assets/kmong_sample_brand_jingle.mp3">파일 내려받기</a>
+          </audio>
+          <p class="meta">가게·브랜드 이름을 얹어 15~30초 완성형 곡으로 제작</p>
+        </div>
+        <div class="track reveal">
+          <h3>광고 BGM</h3>
+          <p class="track-en">Advertisement BGM Sample</p>
+          <audio controls preload="none" src="assets/kmong_sample_ad_bgm.mp3">
+            브라우저가 오디오 재생을 지원하지 않습니다. <a href="assets/kmong_sample_ad_bgm.mp3">파일 내려받기</a>
+          </audio>
+          <p class="meta">숏폼 광고·제품 홍보 영상에 어울리는 밝은 리듬</p>
+        </div>
+        <div class="track reveal">
+          <h3>브이로그 · Lo-fi</h3>
+          <p class="track-en">Lo-fi Vlog BGM Sample</p>
+          <audio controls preload="none" src="assets/kmong_sample_lofi_vlog.mp3">
+            브라우저가 오디오 재생을 지원하지 않습니다. <a href="assets/kmong_sample_lofi_vlog.mp3">파일 내려받기</a>
+          </audio>
+          <p class="meta">유튜브 브이로그·일상 영상용 차분한 배경음악</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Process</p>
+        <h2 id="process-title">이렇게 진행됩니다</h2>
+        <p>문의부터 납품까지 네 단계. 복잡한 계약서나 미팅 없이, 크몽 메신저로 편하게 이야기 나누며 진행합니다.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <h3>문의 · 상담</h3>
+          <p>크몽 메신저로 용도, 원하는 분위기, 참고 이미지를 보내 주세요. 필요한 옵션과 일정을 바로 안내해 드립니다.</p>
+        </div>
+        <div class="step reveal">
+          <h3>기획 · 시안</h3>
+          <p>무드보드와 1차 시안을 먼저 보여 드립니다. 방향이 맞는지 확인한 뒤 본 제작에 들어갑니다.</p>
+        </div>
+        <div class="step reveal">
+          <h3>제작 · 수정</h3>
+          <p>확정된 방향으로 제작하고, 기본 2회까지 무료 수정이 가능합니다. 세부 톤·색·문구를 조정합니다.</p>
+        </div>
+        <div class="step reveal">
+          <h3>납품</h3>
+          <p>원본 파일과 상업용 라이선스를 함께 전달합니다. 숏폼은 게시용 규격, 전자책은 PDF로 드립니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">자주 묻는 질문</h2>
+      </div>
+      <div class="faq">
+        <details class="reveal">
+          <summary>AI로 만든 이미지를 실제 광고에 써도 되나요?</summary>
+          <p>네. 제작·판매하는 모든 이미지에는 상업적 사용 라이선스가 포함되어 광고·상세페이지·SNS에 사용하실 수 있습니다. 다만 파일 자체를 재판매하거나 다른 사람에게 재배포하는 것은 허용되지 않습니다.</p>
+        </details>
+        <details class="reveal">
+          <summary>제작 기간은 얼마나 걸리나요?</summary>
+          <p>이미지는 2~3일, 숏폼 영상과 브랜드송은 3~5일 정도 걸립니다. 수정이 길어지면 일정이 늘어날 수 있고, 급한 일정은 상담 단계에서 말씀해 주시면 조정해 드립니다.</p>
+        </details>
+        <details class="reveal">
+          <summary>수정은 몇 번까지 가능한가요?</summary>
+          <p>기본 2회까지 무료입니다. 구도·톤 변경은 1차 시안 단계에서 반영하는 것이 가장 빠르고 정확합니다.</p>
+        </details>
+        <details class="reveal">
+          <summary>실물 상품인가요?</summary>
+          <p>모두 디지털 결과물입니다. 이미지·영상·음원은 파일로, 터치 보이스 카드는 공유 가능한 웹 링크로, 전자책은 PDF로 전달합니다. 배송이 필요 없습니다.</p>
+        </details>
+        <details class="reveal">
+          <summary>결제와 환불은 어떻게 되나요?</summary>
+          <p>크몽은 안전결제로, Gumroad는 카드 결제로 진행됩니다. 제작 착수 전에는 취소가 가능하며, 디지털 상품은 다운로드 이후 단순 변심 환불이 어렵습니다.</p>
+        </details>
+        <details class="reveal">
+          <summary>심사중인 서비스는 언제 열리나요?</summary>
+          <p>크몽 심사는 영업일 기준 최대 7일 정도 걸립니다. 승인되는 대로 크몽 상품 페이지가 열리고, 이 사이트의 배지도 판매중으로 바뀝니다. 먼저 상담을 원하시면 크몽 1호 상품 메신저로 문의해 주세요.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact-band reveal">
+        <p class="eyebrow" style="justify-content:center">Get in touch</p>
+        <h2 id="contact-title">지금 바로 시작하세요</h2>
+        <p>하고 싶은 것만 알려 주세요. 무엇을 어디에 쓸지, 어떤 분위기면 좋을지 — 나머지는 제작에서 채워 드립니다.</p>
+        <div class="cta-row">
+          <a class="btn btn--gold" href="https://kmong.com/gig/929676" target="_blank" rel="noopener">크몽 메신저로 상담하기</a>
+          <a class="btn btn--ghost" href="https://atelierbon.gumroad.com" target="_blank" rel="noopener">Gumroad 스토어</a>
+        </div>
+        <p class="contact-note">AI 서비스 · 제작물 · 상업용 라이선스 안내는 상담 시 함께 드립니다.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <img src="assets/logo.png" alt="Atelier Bon 로고" width="34" height="34" loading="lazy">
+      <div>
+        <b>ATELIER BON</b>
+        <span>아틀리에본 · AI Creative Studio</span>
+      </div>
+    </div>
+    <nav class="foot-links" aria-label="바로가기">
+      <a href="https://kmong.com/gig/929676" target="_blank" rel="noopener">크몽</a>
+      <a href="https://atelierbon.gumroad.com" target="_blank" rel="noopener">Gumroad</a>
+      <a href="#services">서비스</a>
+      <a href="#portfolio">포트폴리오</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <p class="copy">
+      © <span id="year">2026</span> Atelier Bon · 아틀리에본. All rights reserved.<br>
+      본 사이트의 모든 이미지·음원은 AI 생성 또는 자체 제작물이며, 무단 재배포 및 재판매를 금합니다. 수록된 차트 자료는 학습·참고용으로 특정 종목의 매수·매도를 권유하지 않습니다.
+    </p>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var y = document.getElementById('year');
+    if (y) y.textContent = new Date().getFullYear();
+
+    var t = document.getElementById('navToggle'), nav = document.getElementById('nav');
+    if (t && nav){
+      t.addEventListener('click', function(){
+        var open = nav.classList.toggle('open');
+        t.setAttribute('aria-expanded', open ? 'true' : 'false');
+        t.textContent = open ? '✕' : '☰';
+      });
+      nav.addEventListener('click', function(e){
+        if (e.target.tagName === 'A' && nav.classList.contains('open')){
+          nav.classList.remove('open'); t.setAttribute('aria-expanded','false'); t.textContent = '☰';
+        }
+      });
+    }
+
+    var items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      items.forEach(function(el){ el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:0.08});
+    items.forEach(function(el){ io.observe(el); });
+  })();
+</script>
+</body>
+</html>
