@@ -157,6 +157,7 @@
 
   /* ---------- sections ---------- */
   section{padding:clamp(3.6rem,7vw,5.6rem) 0}
+  section[id]{scroll-margin-top:92px}
   .sec-head{margin-bottom:clamp(1.8rem,4vw,2.9rem);max-width:44rem}
   .sec-head .eyebrow{margin-bottom:.9rem}
   h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.85rem,3.6vw,2.7rem);line-height:1.22;margin:0 0 .7rem;letter-spacing:-.015em}
@@ -210,15 +211,13 @@
 
   /* ---------- gallery ---------- */
   .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
-  .shot{position:relative;overflow:hidden;border-radius:16px;border:1px solid rgba(212,175,55,.14);background:#0b1120}
+  .shot{position:relative;overflow:hidden;border-radius:16px;border:1px solid rgba(212,175,55,.14);background:#0b1120;aspect-ratio:1/1}
   .shot img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease,filter .4s ease}
   .shot:hover img{transform:scale(1.06)}
   .shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.5rem .9rem .8rem;font-size:.74rem;letter-spacing:.02em;color:#eef2f8;
     background:linear-gradient(180deg,transparent,rgba(8,13,24,.92));opacity:.95}
   .shot figcaption small{display:block;color:var(--gold-2);font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:.15rem}
-  .shot--tall{grid-row:span 2}
-  .shot--tall img{height:100%}
-
+  .shot--wide{aspect-ratio:4/3}
   /* ---------- audio ---------- */
   .audio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem}
   .track{border:1px solid rgba(212,175,55,.18);border-radius:16px;padding:1.15rem 1.2rem;background:rgba(255,255,255,.03)}
@@ -278,7 +277,6 @@
     .float-card--2{right:-2%}
     .stats-grid{grid-template-columns:repeat(2,1fr)}
     .gallery{grid-template-columns:repeat(2,1fr)}
-    .shot--tall{grid-row:span 1}
   }
   @media (max-width:820px){
     .nav{
@@ -564,7 +562,7 @@
           <img src="assets/gallery-violet.jpg" alt="바이올렛 캐릭터 터치 보이스 카드 샘플" width="756" height="1344" loading="lazy">
           <figcaption><small>Voice Card</small>터치 보이스 카드 · Violet</figcaption>
         </figure>
-        <figure class="shot shot--tall reveal">
+        <figure class="shot reveal">
           <img src="assets/chart-bible-preview.jpg" alt="실전 차트 바이블 4쪽 미리보기 시트" width="1000" height="1408" loading="lazy">
           <figcaption><small>E-book</small>실전 차트 바이블 · 4쪽 미리보기</figcaption>
         </figure>
