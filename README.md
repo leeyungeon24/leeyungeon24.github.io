@@ -32,3 +32,4 @@ sitemap.xml         사이트맵
 | 실전 차트 바이블 전자책 (크몽 #939593) | 심사중 | — |
 | AI Commercial Photo Pack 27 (Gumroad) | 판매중 $9 | https://atelierbon.gumroad.com/l/ai-photo-pack-27 |
 | Practical Chart Bible 28p (Gumroad) | 판매중 $19 | https://atelierbon.gumroad.com/l/practical-chart-bible |
+| Futures Risk Simulator Pro v2 (Gumroad) | 판매중 $14 | https://atelierbon.gumroad.com/l/futures-risk-simulator-pro-v2 |
