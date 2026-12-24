@@ -26,10 +26,14 @@ sitemap.xml         사이트맵
 | 상품 | 상태 | 링크 |
 | --- | --- | --- |
 | AI 제품 연출컷·모델컷 (크몽 #929676) | 판매중 | https://kmong.com/gig/929676 |
-| AI 광고 숏폼 영상 (크몽 #936998) | 심사중 | — |
-| AI 브랜드송·BGM (크몽 #937151) | 심사중 | — |
-| 터치 보이스 모바일 카드 (크몽 #939260) | 심사중 | — |
-| 실전 차트 바이블 전자책 (크몽 #939593) | 심사중 | — |
-| AI Commercial Photo Pack 27 (Gumroad) | 판매중 $9 | https://atelierbon.gumroad.com/l/ai-photo-pack-27 |
-| Practical Chart Bible 28p (Gumroad) | 판매중 $19 | https://atelierbon.gumroad.com/l/practical-chart-bible |
-| Futures Risk Simulator Pro v2 (Gumroad) | 판매중 $14 | https://atelierbon.gumroad.com/l/futures-risk-simulator-pro-v2 |
+| AI 광고 숏폼 영상 (크몽 #936998) | 판매중 | https://kmong.com/gig/936998 |
+| AI 브랜드송·BGM (크몽 #937151) | 판매중 | https://kmong.com/gig/937151 |
+| 터치 보이스 모바일 카드 (크몽 #939260) | 판매중 | https://kmong.com/gig/939260 |
+| 실전 차트 바이블 전자책 (크몽 #939593) | 판매중 29,000원 | https://kmong.com/gig/939593 |
+| AI Commercial Photo Pack 27 (Gumroad #1) | 판매중 $9 | https://atelierbon.gumroad.com/l/ai-photo-pack-27 |
+| Practical Chart Bible 28p (Gumroad #2) | 판매중 $19 | https://atelierbon.gumroad.com/l/practical-chart-bible |
+| TradingView Pro Indicator & Screener Kit (Gumroad #3) | 판매중 $24 | https://atelierbon.gumroad.com/l/tradingview-pro-indicator-screener-kit |
+| The Seven Deadly Sins — Fine Art Pack (Gumroad #4) | 판매중 $12 | https://atelierbon.gumroad.com/l/seven-deadly-sins-fine-art-pack |
+| Mythic Queens & Goddesses VOL.02 (Gumroad #5) | 판매중 $10 | https://atelierbon.gumroad.com/l/mythic-queens-goddesses-vol02 |
+| Noah's Snail & Nordic Storybook Art Pack (Gumroad #6) | 판매중 $7 | https://atelierbon.gumroad.com/l/noahs-snail-nordic-storybook-art-pack |
+| Futures Risk Simulator Pro v2 (Gumroad #7) | 판매중 $14 | https://atelierbon.gumroad.com/l/futures-risk-simulator-pro-v2 |
